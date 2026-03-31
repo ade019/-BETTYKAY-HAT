@@ -1,0 +1,39 @@
+
+> hat@0.1.0 build
+> next build
+
+▲ Next.js 16.2.1 (Turbopack)
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 6.8s
+  Running TypeScript ...
+  Finished TypeScript in 260ms ...
+  Collecting page data using 3 workers ...
+Error: Failed to load external module @prisma/client-2c3a283f134fdcb6: Error: Cannot find module '.prisma/client/default'
+Require stack:
+- C:\Users\HP\OneDrive\Desktop\hat\node_modules\@prisma\client\default.js
+- C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[root-of-the-server]__0aq4i9n._.js
+- C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[turbopack]_runtime.js
+- C:\Users\HP\OneDrive\Desktop\hat\.next\server\app\api\admin\products\route.js
+- C:\Users\HP\OneDrive\Desktop\hat\node_modules\next\dist\server\require.js
+- C:\Users\HP\OneDrive\Desktop\hat\node_modules\next\dist\server\load-components.js
+- C:\Users\HP\OneDrive\Desktop\hat\node_modules\next\dist\build\utils.js
+- C:\Users\HP\OneDrive\Desktop\hat\node_modules\next\dist\build\worker.js
+- C:\Users\HP\OneDrive\Desktop\hat\node_modules\next\dist\compiled\jest-worker\processChild.js
+    at Context.externalRequire [as x] (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[turbopack]_runtime.js:624:15)
+    at module evaluation (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[root-of-the-server]__0aq4i9n._.js:1:1017)
+    at instantiateModule (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[turbopack]_runtime.js:853:9)
+    at getOrInstantiateModuleFromParent (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[turbopack]_runtime.js:877:12)
+    at Context.esmImport [as i] (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[turbopack]_runtime.js:281:20)
+    at module evaluation (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[root-of-the-server]__0aq4i9n._.js:1:1133)
+    at instantiateModule (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[turbopack]_runtime.js:853:9)
+    at getOrInstantiateModuleFromParent (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[turbopack]_runtime.js:877:12)
+    at Context.esmImport [as i] (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[turbopack]_runtime.js:281:20)
+    at module evaluation (C:\Users\HP\OneDrive\Desktop\hat\.next\server\chunks\[root-of-the-server]__0aq4i9n._.js:1:1486)
+
+> Build error occurred
+Error: Failed to collect page data for /api/admin/products
+    at ignore-listed frames {
+  type: 'Error'
+}
